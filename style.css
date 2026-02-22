@@ -1,0 +1,285 @@
+        p {
+            color: white;
+        }
+
+        .welcometext {
+            display: flex;
+            color: white;
+            font-size: 6vmin;
+            margin-left: 8vh;
+            display: block;
+            flex-wrap: wrap;
+            width: max-content;
+            animation: slide 5s cubic-bezier(0.23, 1, 0.320, 1) forwards;
+        }
+
+        .welcometext p {
+            height: fit-content;
+            line-height: 9vh;
+            margin: -1vh;
+        }
+
+        .welcometext p:nth-child(2) {
+            font-size: 1.33em;
+            background: -webkit-linear-gradient(275deg, rgb(255, 255, 255), rgb(219, 59, 171));
+            background-clip: text;
+            height: 80px;
+            -webkit-text-fill-color: transparent;
+            animation: hue 10s infinite cubic-bezier(0.165, 0.84, 0.44, 1);
+            margin-right: 0;
+        }
+
+        .fa-spinner {
+            animation: spinner infinite 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        @keyframes slide {
+            0% { margin-left: -100vh; }
+            50% { margin-left: -100vh; }
+            100% { margin-left: 8vh; }
+        }
+
+        @keyframes hue {
+            0%, 100% { filter: hue-rotate(20deg); }
+            25% { filter: hue-rotate(70deg); }
+            50% { filter: hue-rotate(140deg); }
+            75% { filter: hue-rotate(270deg); }
+        }
+
+        @keyframes spinner {
+            0% {rotate: 0deg;}
+            100% {rotate: 360deg;}
+        }
+
+        .image-container {
+            position: relative;
+            width: 300px;
+            height: 400px;
+            border: 1px solid rgb(255, 135, 175);
+            box-shadow: rgba(253, 54, 120, 0.384) 0px 50px 140px;
+            border-radius: 5%;
+            overflow: hidden;
+            animation: hue 10s infinite cubic-bezier(0.165, 0.84, 0.44, 1);
+            transition: all 0.5s ease;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 0px;
+            margin: auto;
+            margin-top: 12vh;
+        }
+
+        .image-container img {
+            position: absolute;
+            width: 700px;
+            object-fit: cover;
+            filter: blur(60px);
+            opacity: 0.7;
+        }
+
+        .image-container p, label{
+            color: rgb(255, 255, 255);
+            z-index: 4;
+        }
+
+        @keyframes poo {
+            0% { left: 0px; margin-top: 0px; }
+            50% { left: -400px; margin-top: -50px;}
+            100% { left: 0px; margin-top: 0px; }
+        }
+
+        .image-container img:nth-child(1) {
+            top: -100px;
+            left: 0px;
+            z-index: 3;
+            height: 600px;
+            animation: poo 17.5s infinite
+        }
+
+        .image-container img:nth-child(2) {
+            top: 50px;
+            left: 0px;
+            z-index: 2;
+            height: 400px;
+            animation: poo 20s infinite;
+        }
+
+        .image-container img:nth-child(3) {
+            top: 80px;
+            left: 0px;
+            z-index: 1;
+            height: 400px;
+            animation: poo 25s infinite;
+        }
+
+        .glass {
+            /* From https://css.glass */
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5.7px);
+            -webkit-backdrop-filter: blur(5.7px);
+            border: 1px solid rgba(255, 255, 255, 0.33);
+            color: white;
+        }
+
+        .image-container button {
+            font-family: 'Google Sans';
+            font-size: 16px;
+            cursor: pointer;
+            padding: 14px;
+            position: relative;
+            color: white;
+            z-index: 4;
+            width: 86%;
+        }
+
+        .image-container input {
+            font-family: 'Google Sans';
+            font-size: 16px;
+            outline: none;
+            z-index: 4;
+            padding: 14px;
+            width: 75%;
+        }
+
+        label {
+            margin-right: auto;
+            padding-left: 24px;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: rgba(236, 110, 152, 0.144);
+            animation: hue 10s infinite cubic-bezier(0.165, 0.84, 0.44, 1);
+            box-shadow: rgba(224, 50, 108, 0.301) 0px 0px 100px;
+            border-bottom: 1px solid rgba(255, 135, 175, 0.226);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        ul li a {
+            display: block;
+            color: white;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul li a:hover {
+            background-color: rgba(255, 101, 152, 0.205);
+        }
+
+        .form-container {
+            position: relative;
+            width: 500px;
+            height: 600px;
+            border: 1px solid rgb(255, 135, 175);
+            box-shadow: rgba(253, 54, 120, 0.384) 0px 50px 140px;
+            border-radius: 10%;
+            animation: hue 10s infinite cubic-bezier(0.165, 0.84, 0.44, 1);
+            transition: all 0.5s ease;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 0px;
+            margin: auto;
+            display: flex;
+            overflow: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            background: transparent;
+            width: 5px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: rgb(131, 131, 131);
+            border-radius: 1000px;
+            animation: hue 10s infinite cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .form-container img:nth-child(1) {
+            top: -55px;
+            left: 0px;
+            z-index: 3;
+            height: 800px;
+            animation: poo 17.5s infinite
+        }
+
+        .form-container img:nth-child(2) {
+            top: 95px;
+            left: 0px;
+            z-index: 2;
+            height: 600px;
+            animation: poo 20s infinite;
+        }
+
+        .form-container img:nth-child(3) {
+            top: 125px;
+            left: 0px;
+            z-index: 1;
+            height: 600px;
+            animation: poo 25s infinite;
+        }
+
+        .form-container img {
+            position: absolute;
+            width: 900px;
+            object-fit: cover;
+            filter: blur(60px);
+            opacity: 0.7;
+        }
+
+        .form-container div p{
+            color: rgb(255, 255, 255);
+            z-index: 4;
+            width: fit-content;
+            margin: 0px;
+            padding: 5px;
+        }
+
+        .form-container div div div {
+            display: flex;
+            justify-content: center;
+            gap: 0px;
+            margin-top: 0px;
+        }
+
+        .form-container div div {
+            margin-bottom: 10px;
+        }
+
+        .form-container select, button {
+            font-family: 'Google Sans';
+            font-size: 16px;
+            outline: none;
+            z-index: 4;
+            padding: 14px;
+            width: 120%;
+            cursor: pointer;
+        }
+
+        .form-container input {
+            cursor: pointer;
+        }
+
+        option {
+            color: black;
+        }
+        
+        .playerlist {
+            overflow: scroll;
+            z-index: 6;
+            width: 75%;
+            opacity: 0%;
+            transition: all 0.5s ease;
+            margin-top: 20px;
+            justify-content: center;
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .playerlist p {
+            font-size: larger;
+        }

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <script src="https://kit.fontawesome.com/f93d92085b.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<style>
+    body {
+            background-color: rgb(21, 20, 27);
+            height: 100vh;
+            margin: 0;
+            gap: 30px;
+            font-family:'Google Sans';
+    }
+</style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <ul>
+        <li><a href="index.html">Intramurals SY 2025-2026</a></li>
+        <div style="display: flex;">
+            <li><a href="index.html">Sign Up</a></li>
+            <li><a href="team.html">Team Checker</a></li>
+            <li><a href="players.html">Players</a></li>
+        </div>
+    </ul>
+<div class="containertainer">
+    <div class="image-container" style="display: flex;">
+        <!--Images for Gradient-->
+        <img src="col3.png" alt="Image 1">
+        <img src="col2.png" alt="Image 2">
+        <img src="col1.png" alt="Image 3">
+        <!--Content-->
+        <p style="font-size: 35px; top: 0px; position: relative;">Create Account</p>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" class="glass" pattern="[A-Za-z0-9]+">
+            <br>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" class="glass">
+            <br>
+        <button class="glass" id="signup" onclick="signUp()">Sign Up</button>
+        <p id="result"></p>
+    </div>
+</div>
+<script>
+    function signUp(){
+        saveUser()
+        checkEligible()
+    }
+
+    function saveUser(){
+        const username = document.getElementById('username').value;
+        sessionStorage.setItem("username", username)
+        document.getElementById('signup').innerHTML = '<i class="fa fa-spinner"></i>'
+    }
+</script>
+<py-script src="main.py"></py-script>
+</body>
+</html>

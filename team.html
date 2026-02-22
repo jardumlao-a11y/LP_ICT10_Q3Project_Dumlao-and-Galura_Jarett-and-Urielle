@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="https://kit.fontawesome.com/f93d92085b.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+    body {
+            background-color: rgb(21, 20, 27);
+            margin: 0;
+            font-family:'Google Sans';
+            position: relative;
+    }
+</style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <ul>
+        <li><a href="index.html">Intramurals SY 2025-2026</a></li>
+        <div style="display: flex;">
+            <li><a href="index.html">Sign Up</a></li>
+            <li><a href="team.html">Team Checker</a></li>
+            <li><a href="players.html">Players</a></li>
+        </div>
+    </ul>
+    <!--Welcome Text-->
+    <div style="display: flex; margin-top: 8vh; overflow: hidden;">
+        <div class="welcometext">
+            <p>Hello,</p>
+            <p><span id="username">user</span></p>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <img src="col3.png" alt="Image 1">
+        <img src="col2.png" alt="Image 2">
+        <img src="col1.png" alt="Image 3">
+        <p style="font-size: 35px; top: -0px; position: relative; z-index: 5;">Team Checker</p>
+        <div style="z-index: 5; align-items: center; display: flex; flex-direction: column;">
+            <div>
+                <p>Are you done with the online registration?</p>
+                <div>
+                    <input type="radio" name="registered" value="yes">
+                    <p>Yes</p>
+                    <input type="radio" name="registered" value="no">
+                    <p>No</p>
+                </div>
+            </div>
+            <div>
+                <p>Do you have medical clearance from the clinic?</p>
+                <div>
+                    <input type="radio" name="medical" value="yes">
+                    <p>Yes</p>
+                    <input type="radio" name="medical" value="no">
+                    <p>No</p>
+                </div>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <p>What is your Grade and Section?</p>
+                <br>
+                <select id="grade" class="glass">
+                    <option value="7">Grade 7</option>
+                    <option value="8">Grade 8</option>
+                    <option value="9">Grade 9</option>
+                    <option value="10">Grade 10</option>
+                </select>
+                <br>
+                <select id="section" class="glass">
+                    <option value="R">Ruby</option>
+                    <option value="E">Emerald</option>
+                    <option value="S">Sapphire</option>
+                    <option value="T">Topaz</option>
+                </select>
+                <br>
+                <button class="glass" id="checkteam" onclick="checkTeam()">Submit form</button>
+            </div>
+            <p id="team" style="font-size: larger;"></p>
+        </div>
+    </div>
+<script>
+    var data = sessionStorage.getItem('username')
+    document.getElementById('username').innerText = data + "!"
+</script>
+<py-script src="main.py"></py-script>
+</body>
+</html>

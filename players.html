@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Players</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://kit.fontawesome.com/f93d92085b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<style>
+    body {
+            background-color: rgb(21, 20, 27);
+            margin: 0;
+            font-family:'Google Sans';
+    }
+</style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <ul>
+        <li><a href="index.html">Intramurals SY 2025-2026</a></li>
+        <div style="display: flex;">
+            <li><a href="index.html">Sign Up</a></li>
+            <li><a href="team.html">Team Checker</a></li>
+            <li><a href="players.html">Players</a></li>
+        </div>
+    </ul>
+
+    <div class="form-container" style="margin-top: 50px; height: 500px;">
+        <img src="col3.png" alt="Image 1">
+        <img src="col2.png" alt="Image 2">
+        <img src="col1.png" alt="Image 3">
+        <p style="font-size: 35px; position: relative; z-index: 5;">List of Players</p>
+        <button class="glass" style="width: 75%;" id="show" onclick="showPlayers()">Show Players</button>
+        <div class="glass playerlist" id="listContainer">
+            <p id="players" style="z-index: 5;"></p>
+        </div>
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
